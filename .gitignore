@@ -1,0 +1,11 @@
+# Bỏ qua thư mục .history
+.history/
+
+# Các file và thư mục thường bỏ qua trong dự án PHP
+vendor/
+node_modules/
+.env
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
